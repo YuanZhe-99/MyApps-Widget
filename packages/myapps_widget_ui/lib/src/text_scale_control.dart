@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:myapps_widget_core/myapps_widget_core.dart';
 
 /// The "widget text size" setting: a title row with the current percentage

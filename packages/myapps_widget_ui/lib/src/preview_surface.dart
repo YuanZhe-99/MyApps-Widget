@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A fixed-size, rounded, tinted card that stands in for a launcher cell in
 /// an in-app widget preview.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 - 2026-12-29
+
+Widget previews and text scale controls use Flutter's standalone `material_ui`.
+The native widget envelope, pending actions and privacy contract are unchanged.
+
 ## 0.2.0 - 2026-11-03
 
 Adds interactive widgets through a pending-action queue. Native controls append a `WidgetAction`

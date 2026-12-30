@@ -6,6 +6,8 @@ MyApps-Widget 是 MyApps 系列在 Android 和 iOS 上桌面小组件的共享�
 
 ## 包与组成部分
 
+预览控件使用 Flutter 独立的 `material_ui` 库。核心包、原生桥接和封装格式独立于此界面依赖。
+
 | 部分 | 职责 |
 |---|---|
 | `packages/myapps_widget_core` | 纯 Dart：`WidgetEnvelope` 及其容错读取、`WidgetKindDescriptor`、`WidgetPrivacy`、`WidgetTextScale`、`WidgetDeepLink`、`WidgetAction` 和 `WidgetActionQueue`；不依赖 Flutter |

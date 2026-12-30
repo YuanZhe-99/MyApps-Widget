@@ -9,6 +9,9 @@ the choice of widgets stay in each application.
 
 ## Packages and parts
 
+Preview controls use Flutter's standalone `material_ui` library. The core package,
+native bridges and the envelope format are independent of this UI dependency.
+
 | Part | Responsibility |
 |---|---|
 | `packages/myapps_widget_core` | Pure Dart: `WidgetEnvelope` and its tolerant reader, `WidgetKindDescriptor`, `WidgetPrivacy`, `WidgetTextScale`, `WidgetDeepLink`, `WidgetAction` and `WidgetActionQueue`; no Flutter |

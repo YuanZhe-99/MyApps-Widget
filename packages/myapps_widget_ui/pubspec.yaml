@@ -1,6 +1,6 @@
 name: myapps_widget_ui
 description: Flutter settings and preview building blocks for MyApps home-screen widgets.
-version: 0.2.0
+version: 0.2.1
 publish_to: none
 environment:
   sdk: ^3.8.0
@@ -10,6 +10,7 @@ dependencies:
     path: ../myapps_widget_core
   flutter:
     sdk: flutter
+  material_ui: ^1.0.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
