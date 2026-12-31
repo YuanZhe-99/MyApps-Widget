@@ -22,6 +22,11 @@ changing implementation. Keep the English and Chinese documentation mirrors alig
 - Do not create release tags for documentation or repository scaffolding alone.
 - Remove temporary milestone plans after completion; retain formal contracts.
 
+During edits, target affected tests with `dart test` in the core package or
+`flutter test --no-pub` in resolved Flutter packages. Check native consumers when
+the contract changes. Reuse caches by default and remove temporary payloads in
+teardown. Required package, CI and release checks stay unchanged.
+
 Run `python3 tool/check_docs.py` for documentation changes and the package checks in
 `doc/en-us/verification.md` for code changes. The branch is `main`; push the commit first, then
 the tag, to both `origin` and `github`.
